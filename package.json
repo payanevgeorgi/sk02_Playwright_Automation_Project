@@ -1,0 +1,25 @@
+{
+  "name": "booknest-playwright-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Final course project: Playwright + TypeScript test automation framework for the BookNest bookstore",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "start:final": "node 07-final-project/app/server.mjs",
+    "test:final": "playwright test -c 07-final-project",
+    "test:final:chrome": "playwright test -c 07-final-project --project=chrome",
+    "test:final:firefox": "playwright test -c 07-final-project --project=firefox",
+    "test:final:api": "playwright test -c 07-final-project --project=api",
+    "test:final:shard1": "playwright test -c 07-final-project --shard=1/2",
+    "test:final:shard2": "playwright test -c 07-final-project --shard=2/2",
+    "test:final:headed": "playwright test -c 07-final-project --project=chrome --headed --workers=1",
+    "test:final:debug": "playwright test -c 07-final-project --project=chrome --debug",
+    "report:final": "playwright show-report 07-final-project/playwright-report",
+    "typecheck": "tsc --noEmit -p ."
+  }
+}
